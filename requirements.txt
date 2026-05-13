@@ -1,0 +1,14 @@
+requests
+numpy
+pandas
+pytesseract
+faiss-cpu
+ollama
+pdf2image
+Pillow
+sentence-transformers
+torch
+transformers
+flask
+flask-cors
+gunicorn
